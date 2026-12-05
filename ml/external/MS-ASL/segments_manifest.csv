@@ -1,0 +1,78 @@
+﻿segment_id,split,sign,video_id,signer_id,start_time,end_time,duration,fps,width,height,label,source_url,video_path
+train_thank_you_01200,train,thank you,QUF1JHzBXhw,2,0.0,5.196,5.196,17.13,640.0,360.0,75,https://www.youtube.com/watch?v=QUF1JHzBXhw,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\QUF1JHzBXhw.mp4
+train_yes_01777,train,yes,zGwP9fAhpl4,2,0.0,4.72,4.72,29.659,640.0,360.0,20,https://www.youtube.com/watch?v=zGwP9fAhpl4,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\zGwP9fAhpl4.mp4
+train_yes_02519,train,yes,mfrGIHTnKvI,94,134.348,136.553,2.205,24.042,640.0,360.0,20,https://www.youtube.com/watch?v=mfrGIHTnKvI,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\mfrGIHTnKvI.mp4
+train_thank_you_03169,train,thank you,7XHOmZYiBew,229,0.0,2.574,2.574,29.917,480.0,270.0,75,www.youtube.com/watch?v=7XHOmZYiBew,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\7XHOmZYiBew.mp4
+train_thank_you_03952,train,thank you,6XcxbPfP5YQ,94,19.12,22.88,3.76,25.0,1280.0,720.0,75,https://www.youtube.com/watch?v=6XcxbPfP5YQ,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\6XcxbPfP5YQ.mp4
+train_thank_you_04288,train,thank you,__lLQ3mhCvM,190,0.0,2.8,2.8,25.0,640.0,360.0,75,https://www.youtube.com/watch?v=__lLQ3mhCvM,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\__lLQ3mhCvM.mp4
+train_yes_04639,train,yes,0usayvOXzHo,0,0.0,1.969,1.969,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=0usayvOXzHo,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\0usayvOXzHo.mp4
+train_yes_04698,train,yes,gpNDuOwyW7Q,38,0.0,3.971,3.971,29.97,640.0,360.0,20,www.youtube.com/watch?v=gpNDuOwyW7Q,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\gpNDuOwyW7Q.mp4
+train_thank_you_04963,train,thank you,6UrcyZ-QeiU,205,152.653,153.987,1.334,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=6UrcyZ-QeiU,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\6UrcyZ-QeiU.mp4
+train_thank_you_04964,train,thank you,6UrcyZ-QeiU,205,155.322,156.99,1.668,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=6UrcyZ-QeiU,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\6UrcyZ-QeiU.mp4
+train_thank_you_04965,train,thank you,6UrcyZ-QeiU,205,157.324,159.326,2.002,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=6UrcyZ-QeiU,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\6UrcyZ-QeiU.mp4
+train_thank_you_05713,train,thank you,MAH3fmzKWM8,152,0.0,1.92,1.92,25.0,480.0,272.0,75,https://www.youtube.com/watch?v=MAH3fmzKWM8,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\MAH3fmzKWM8.mp4
+train_thank_you_06496,train,thank you,eMZdggjnLQA,24,31.732,35.669,3.937,29.97,1280.0,720.0,75,https://www.youtube.com/watch?v=eMZdggjnLQA,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\eMZdggjnLQA.mp4
+train_yes_06509,train,yes,eMZdggjnLQA,24,119.753,123.69,3.937,29.97,1280.0,720.0,20,https://www.youtube.com/watch?v=eMZdggjnLQA,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\eMZdggjnLQA.mp4
+train_thank_you_06714,train,thank you,-LB4ENHxcIs,233,24.391,26.56,2.169,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=-LB4ENHxcIs,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\-LB4ENHxcIs.mp4
+train_yes_06717,train,yes,-LB4ENHxcIs,233,37.971,40.207,2.236,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=-LB4ENHxcIs,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\-LB4ENHxcIs.mp4
+train_yes_07783,train,yes,p8OYydc3WQM,262,81.148,85.352,4.204,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=p8OYydc3WQM,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\p8OYydc3WQM.mp4
+train_yes_08416,train,yes,rWIDL_GpaJc,274,129.488,134.692,5.204,29.972,1280.0,720.0,20,https://www.youtube.com/watch?v=rWIDL_GpaJc&t=3s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\rWIDL_GpaJc.mp4
+train_yes_08503,train,yes,MDQQ9WZNwcc,126,118.985,122.022,3.037,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=MDQQ9WZNwcc,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\MDQQ9WZNwcc.mp4
+train_thank_you_08506,train,thank you,MDQQ9WZNwcc,126,135.035,141.007,5.972,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=MDQQ9WZNwcc,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\MDQQ9WZNwcc.mp4
+train_yes_08843,train,yes,3J2KaRL9i_Q,0,0.0,1.968,1.968,29.975,640.0,360.0,20,https://www.youtube.com/watch?v=3J2KaRL9i_Q,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\3J2KaRL9i_Q.mp4
+train_yes_09246,train,yes,DOZJOFHs75s,95,32.499,34.201,1.702,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=DOZJOFHs75s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\DOZJOFHs75s.mp4
+train_yes_09247,train,yes,DOZJOFHs75s,95,34.368,35.702,1.334,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=DOZJOFHs75s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\DOZJOFHs75s.mp4
+train_yes_09248,train,yes,DOZJOFHs75s,95,35.769,37.037,1.268,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=DOZJOFHs75s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\DOZJOFHs75s.mp4
+train_thank_you_09263,train,thank you,DOZJOFHs75s,95,101.301,105.606,4.305,29.97,480.0,360.0,75,https://www.youtube.com/watch?v=DOZJOFHs75s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\DOZJOFHs75s.mp4
+train_yes_09535,train,yes,V9nSkd0Oib4,0,0.0,2.067,2.067,30.0,320.0,240.0,20,https://www.youtube.com/watch?v=V9nSkd0Oib4,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\V9nSkd0Oib4.mp4
+train_yes_09610,train,yes,_uxgyigXU3g,152,0.0,2.16,2.16,25.0,500.0,284.0,20,https://www.youtube.com/watch?v=_uxgyigXU3g,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\_uxgyigXU3g.mp4
+train_thank_you_09932,train,thank you,XtkDeYBnR8o,309,186.92,188.588,1.668,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=XtkDeYBnR8o,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\XtkDeYBnR8o.mp4
+train_thank_you_09933,train,thank you,XtkDeYBnR8o,309,189.589,191.258,1.669,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=XtkDeYBnR8o,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\XtkDeYBnR8o.mp4
+train_yes_10078,train,yes,E0nkn4JtHgU,144,2.336,8.008,5.672,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=E0nkn4JtHgU,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\E0nkn4JtHgU.mp4
+train_yes_10079,train,yes,E0nkn4JtHgU,144,8.008,12.012,4.004,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=E0nkn4JtHgU,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\E0nkn4JtHgU.mp4
+train_yes_10517,train,yes,75BkNdtDsoQ,77,308.72,315.52,6.8,25.0,640.0,360.0,20,https://www.youtube.com/watch?v=75BkNdtDsoQ,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\75BkNdtDsoQ.mp4
+train_thank_you_11120,train,thank you,KRrKqGEGdMg,32,740.873,745.812,4.939,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=KRrKqGEGdMg,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\KRrKqGEGdMg.mp4
+train_yes_11409,train,yes,JLNxO35tB-U,0,0.0,1.535,1.535,29.97,640.0,360.0,20,www.youtube.com/watch?v=JLNxO35tB-U,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\JLNxO35tB-U.mp4
+train_thank_you_11548,train,thank you,Te0eziWqJPw,69,0.0,3.867,3.867,30.0,480.0,360.0,75,https://www.youtube.com/watch?v=Te0eziWqJPw,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\Te0eziWqJPw.mp4
+train_thank_you_12132,train,thank you,4Nh1iFv2BMc,72,10.41,14.181,3.771,29.97,626.0,360.0,75,https://www.youtube.com/watch?v=4Nh1iFv2BMc,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\4Nh1iFv2BMc.mp4
+train_yes_12263,train,yes,rkQZQhloXuE,370,257.157,259.493,2.336,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=rkQZQhloXuE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\rkQZQhloXuE.mp4
+train_yes_12264,train,yes,rkQZQhloXuE,370,259.826,262.162,2.336,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=rkQZQhloXuE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\rkQZQhloXuE.mp4
+train_thank_you_12276,train,thank you,rkQZQhloXuE,370,304.638,305.972,1.334,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=rkQZQhloXuE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\rkQZQhloXuE.mp4
+train_thank_you_12277,train,thank you,rkQZQhloXuE,370,306.973,308.642,1.669,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=rkQZQhloXuE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\rkQZQhloXuE.mp4
+train_thank_you_12616,train,thank you,uPKOwziViaw,124,555.088,557.157,2.069,29.97,1280.0,720.0,75,https://www.youtube.com/watch?v=uPKOwziViaw,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\uPKOwziViaw.mp4
+train_yes_12623,train,yes,uPKOwziViaw,124,608.141,609.642,1.501,29.97,1280.0,720.0,20,https://www.youtube.com/watch?v=uPKOwziViaw,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\uPKOwziViaw.mp4
+train_yes_12656,train,yes,iHR2uV-Uxc8,349,317.35,320.887,3.537,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=iHR2uV-Uxc8,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\iHR2uV-Uxc8.mp4
+train_yes_13033,train,yes,yq5jgmkYOBo,62,0.0,2.067,2.067,30.0,640.0,360.0,20,https://www.youtube.com/watch?v=yq5jgmkYOBo,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\yq5jgmkYOBo.mp4
+train_thank_you_13135,train,thank you,owXsDIKq4lk,391,121.388,124.925,3.537,29.97,1280.0,720.0,75,https://www.youtube.com/watch?v=owXsDIKq4lk,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\owXsDIKq4lk.mp4
+train_yes_13140,train,yes,owXsDIKq4lk,391,162.796,166.8,4.004,29.97,1280.0,720.0,20,https://www.youtube.com/watch?v=owXsDIKq4lk,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\owXsDIKq4lk.mp4
+train_yes_13450,train,yes,WxY7E9P46DM,394,336.24,342.46,6.22,28.78,1080.0,720.0,20,https://www.youtube.com/watch?v=WxY7E9P46DM,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\WxY7E9P46DM.mp4
+train_yes_13692,train,yes,Eq6SnaimpzQ,399,340.04,342.676,2.636,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=Eq6SnaimpzQ,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\Eq6SnaimpzQ.mp4
+train_yes_13763,train,yes,FNt4N8WFuVY,401,157.286,161.267,3.981,23.867,270.0,360.0,20,https://www.youtube.com/watch?v=FNt4N8WFuVY,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\FNt4N8WFuVY.mp4
+train_yes_14007,train,yes,yG09SQB0Hds,160,73.74,75.042,1.302,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=yG09SQB0Hds,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\yG09SQB0Hds.mp4
+train_yes_14530,train,yes,TDoqoJDX280,124,123.991,130.33,6.339,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=TDoqoJDX280,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\TDoqoJDX280.mp4
+train_yes_15068,train,yes,q_p38s5JsXo,12,39.0,41.64,2.64,25.0,1280.0,720.0,20,https://www.youtube.com/watch?v=q_p38s5JsXo,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\q_p38s5JsXo.mp4
+train_yes_15069,train,yes,q_p38s5JsXo,12,42.12,42.92,0.8,25.0,1280.0,720.0,20,https://www.youtube.com/watch?v=q_p38s5JsXo,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\q_p38s5JsXo.mp4
+train_yes_15268,train,yes,nvaS2J5mcEk,417,381.981,384.784,2.803,29.97,202.0,360.0,20,https://www.youtube.com/watch?v=nvaS2J5mcEk,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\nvaS2J5mcEk.mp4
+train_thank_you_15569,train,thank you,2zIXu4qXXlk,0,0.0,1.567,1.567,30.0,320.0,240.0,75,https://www.youtube.com/watch?v=2zIXu4qXXlk,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\2zIXu4qXXlk.mp4
+val_yes_00818,val,yes,gPlAfYvevxc,66,0.0,3.12,3.12,25.0,640.0,360.0,20,www.youtube.com/watch?v=gPlAfYvevxc,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\gPlAfYvevxc.mp4
+val_yes_01132,val,yes,0bIF7jh6lnE,125,104.171,108.208,4.037,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=0bIF7jh6lnE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\0bIF7jh6lnE.mp4
+val_yes_01133,val,yes,0bIF7jh6lnE,125,107.874,109.609,1.735,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=0bIF7jh6lnE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\0bIF7jh6lnE.mp4
+val_yes_01134,val,yes,0bIF7jh6lnE,125,109.543,110.344,0.801,29.97,480.0,360.0,20,https://www.youtube.com/watch?v=0bIF7jh6lnE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\0bIF7jh6lnE.mp4
+val_yes_01608,val,yes,5sILDEiOcQ0,125,224.758,228.174,3.416,24.004,1280.0,720.0,20,https://www.youtube.com/watch?v=5sILDEiOcQ0,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\5sILDEiOcQ0.mp4
+val_yes_01655,val,yes,g59_3vr_NT0,163,261.333,265.367,4.034,30.0,1280.0,720.0,20,https://www.youtube.com/watch?v=g59_3vr_NT0,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\g59_3vr_NT0.mp4
+val_thank_you_01658,val,thank you,9g-hioQapYE,63,33.4,34.867,1.467,30.0,1280.0,720.0,75,https://www.youtube.com/watch?v=9g-hioQapYE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\9g-hioQapYE.mp4
+val_thank_you_02356,val,thank you,HUMEcnkvhJU,251,1069.402,1072.071,2.669,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\HUMEcnkvhJU.mp4
+val_thank_you_02357,val,thank you,HUMEcnkvhJU,251,1072.071,1077.41,5.339,29.97,640.0,360.0,75,https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\HUMEcnkvhJU.mp4
+val_yes_02384,val,yes,HUMEcnkvhJU,251,1330.129,1332.798,2.669,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\HUMEcnkvhJU.mp4
+val_yes_02385,val,yes,HUMEcnkvhJU,251,1332.798,1336.468,3.67,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\HUMEcnkvhJU.mp4
+val_yes_02437,val,yes,bX1eJjB3nyA,261,144.578,146.613,2.035,29.97,640.0,360.0,20,https://www.youtube.com/watch?v=bX1eJjB3nyA,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\bX1eJjB3nyA.mp4
+val_yes_03128,val,yes,kMO8kgPiQHY,3,0.0,2.933,2.933,15.0,480.0,360.0,20,https://www.youtube.com/watch?v=kMO8kgPiQHY,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\kMO8kgPiQHY.mp4
+val_thank_you_03468,val,thank you,sQELZPmche8,140,23.946,26.426,2.48,29.441,480.0,360.0,75,https://www.youtube.com/watch?v=sQELZPmche8,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\sQELZPmche8.mp4
+val_yes_03471,val,yes,sQELZPmche8,140,40.522,43.205,2.683,29.441,480.0,360.0,20,https://www.youtube.com/watch?v=sQELZPmche8,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\sQELZPmche8.mp4
+val_yes_03992,val,yes,-on_5PoBEak,87,0.0,3.443,3.443,24.975,1280.0,720.0,20,https://www.youtube.com/watch?v=-on_5PoBEak,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\-on_5PoBEak.mp4
+test_thank_you_01118,test,thank you,otTiJBUrJmI,10,130.33,132.799,2.469,29.97,1280.0,720.0,75,https://www.youtube.com/watch?v=otTiJBUrJmI,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\otTiJBUrJmI.mp4
+test_thank_you_02039,test,thank you,FwGL9FjFpYI,26,367.934,370.27,2.336,29.97,1280.0,720.0,75,https://www.youtube.com/watch?v=FwGL9FjFpYI&t=1s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\FwGL9FjFpYI.mp4
+test_yes_02068,test,yes,FwGL9FjFpYI,26,532.165,535.235,3.07,29.97,1280.0,720.0,20,https://www.youtube.com/watch?v=FwGL9FjFpYI&t=1s,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\FwGL9FjFpYI.mp4
+test_yes_03520,test,yes,SJAhRxI7i9c,10,163.932,167.435,3.503,29.976,1280.0,720.0,20,https://www.youtube.com/watch?v=SJAhRxI7i9c,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\SJAhRxI7i9c.mp4
+test_yes_04015,test,yes,RMUydgQr9TE,26,18.952,21.221,2.269,29.97,1280.0,720.0,20,https://www.youtube.com/watch?v=RMUydgQr9TE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\RMUydgQr9TE.mp4
+test_thank_you_04022,test,thank you,RMUydgQr9TE,26,41.441,42.976,1.535,29.97,1280.0,720.0,75,https://www.youtube.com/watch?v=RMUydgQr9TE,E:\FYP\CTS CODE\ml\external\MS-ASL\videos\RMUydgQr9TE.mp4

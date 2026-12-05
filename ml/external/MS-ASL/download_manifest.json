@@ -1,0 +1,2519 @@
+[
+  {
+    "video_id": "-LB4ENHxcIs",
+    "url": "https://www.youtube.com/watch?v=-LB4ENHxcIs",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=-LB4ENHxcIs",
+        "start_time": 24.391,
+        "end_time": 26.56,
+        "signer_id": 233,
+        "label": 75,
+        "file": "ASL Class 02-08-10",
+        "box": [
+          0.0,
+          0.21872970461845398,
+          1.0,
+          0.8667811155319214
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=-LB4ENHxcIs",
+        "start_time": 37.971,
+        "end_time": 40.207,
+        "signer_id": 233,
+        "label": 20,
+        "file": "ASL Class 02-08-10",
+        "box": [
+          0.0,
+          0.0974072515964508,
+          0.9994763731956482,
+          0.8503116369247437
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "-WHGzWZa_gk",
+    "url": "www.youtube.com/watch?v=-WHGzWZa_gk",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=-WHGzWZa_gk",
+        "start_time": 0.0,
+        "end_time": 2.135,
+        "signer_id": 110,
+        "label": 20,
+        "file": "yes b",
+        "box": [
+          0.08891206979751587,
+          0.24423594772815704,
+          0.9987152814865112,
+          0.6766344308853149
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "-on_5PoBEak",
+    "url": "https://www.youtube.com/watch?v=-on_5PoBEak",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=-on_5PoBEak",
+        "start_time": 0.0,
+        "end_time": 3.443,
+        "signer_id": 87,
+        "label": 20,
+        "file": "YES",
+        "box": [
+          0.0,
+          0.018039703369140625,
+          1.0,
+          0.8962135314941406
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "0bIF7jh6lnE",
+    "url": "https://www.youtube.com/watch?v=0bIF7jh6lnE",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=0bIF7jh6lnE",
+        "start_time": 104.171,
+        "end_time": 108.208,
+        "signer_id": 125,
+        "label": 20,
+        "file": "ASL I - Unit 2 - Vocabulary",
+        "box": [
+          0.17839103937149048,
+          0.21352511644363403,
+          0.8863436579704285,
+          0.9737863540649414
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=0bIF7jh6lnE",
+        "start_time": 107.874,
+        "end_time": 109.609,
+        "signer_id": 125,
+        "label": 20,
+        "file": "ASL I - Unit 2 - Vocabulary",
+        "box": [
+          0.18493294715881348,
+          0.21282804012298584,
+          0.8753141164779663,
+          0.9049719572067261
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=0bIF7jh6lnE",
+        "start_time": 109.543,
+        "end_time": 110.344,
+        "signer_id": 125,
+        "label": 20,
+        "file": "ASL I - Unit 2 - Vocabulary",
+        "box": [
+          0.19057118892669678,
+          0.22106358408927917,
+          0.8759032487869263,
+          0.9288681745529175
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "0usayvOXzHo",
+    "url": "https://www.youtube.com/watch?v=0usayvOXzHo",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=0usayvOXzHo",
+        "start_time": 0.0,
+        "end_time": 1.969,
+        "signer_id": 0,
+        "label": 20,
+        "file": "YES(3)",
+        "box": [
+          0.06121039390563965,
+          0.25355279445648193,
+          1.0,
+          0.7078452706336975
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "0v4Y9WGhES8",
+    "url": "https://www.youtube.com/watch?v=0v4Y9WGhES8",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=0v4Y9WGhES8",
+        "start_time": 83.417,
+        "end_time": 86.753,
+        "signer_id": 265,
+        "label": 20,
+        "file": "ASL1Chapter1 Vocab",
+        "box": [
+          0.0792320966720581,
+          0.277839720249176,
+          0.9999117851257324,
+          0.8080112338066101
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=0v4Y9WGhES8",
+        "start_time": 147.314,
+        "end_time": 150.65,
+        "signer_id": 265,
+        "label": 75,
+        "file": "ASL1Chapter1 Vocab",
+        "box": [
+          0.07146096229553223,
+          0.23219771683216095,
+          1.0,
+          0.7766469120979309
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=0v4Y9WGhES8",
+        "start_time": 151.318,
+        "end_time": 153.654,
+        "signer_id": 265,
+        "label": 75,
+        "file": "ASL1Chapter1 Vocab",
+        "box": [
+          0.07146096229553223,
+          0.23219771683216095,
+          1.0,
+          0.7766469120979309
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "2zIXu4qXXlk",
+    "url": "https://www.youtube.com/watch?v=2zIXu4qXXlk",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=2zIXu4qXXlk",
+        "start_time": 0.0,
+        "end_time": 1.567,
+        "signer_id": 0,
+        "label": 75,
+        "file": "THANK YOU",
+        "box": [
+          0.01851475238800049,
+          0.15730252861976624,
+          1.0,
+          0.9137334227561951
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "3J2KaRL9i_Q",
+    "url": "https://www.youtube.com/watch?v=3J2KaRL9i_Q",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=3J2KaRL9i_Q",
+        "start_time": 0.0,
+        "end_time": 1.968,
+        "signer_id": 0,
+        "label": 20,
+        "file": "yes-Y-E-S-lexicalized",
+        "box": [
+          0.07417863607406616,
+          0.17884260416030884,
+          1.0,
+          0.7048987746238708
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "4Nh1iFv2BMc",
+    "url": "https://www.youtube.com/watch?v=4Nh1iFv2BMc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=4Nh1iFv2BMc",
+        "start_time": 10.41,
+        "end_time": 14.181,
+        "signer_id": 72,
+        "label": 75,
+        "file": "Unit 03 Vocabulary",
+        "box": [
+          0.13520416617393494,
+          0.2808431386947632,
+          1.0,
+          0.6396791338920593
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "5sILDEiOcQ0",
+    "url": "https://www.youtube.com/watch?v=5sILDEiOcQ0",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=5sILDEiOcQ0",
+        "start_time": 224.758,
+        "end_time": 228.174,
+        "signer_id": 125,
+        "label": 20,
+        "file": "ASL I Unit 7 Bingo Vocabulary",
+        "box": [
+          0.23365986347198486,
+          0.44123971462249756,
+          0.9878643751144409,
+          0.9522048234939575
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "6UrcyZ-QeiU",
+    "url": "https://www.youtube.com/watch?v=6UrcyZ-QeiU",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=6UrcyZ-QeiU",
+        "start_time": 152.653,
+        "end_time": 153.987,
+        "signer_id": 205,
+        "label": 75,
+        "file": "Examples of Baby Sign Language",
+        "box": [
+          0.11269670724868774,
+          0.14291194081306458,
+          0.8604267835617065,
+          0.7574819922447205
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=6UrcyZ-QeiU",
+        "start_time": 155.322,
+        "end_time": 156.99,
+        "signer_id": 205,
+        "label": 75,
+        "file": "Examples of Baby Sign Language",
+        "box": [
+          0.11269670724868774,
+          0.14291194081306458,
+          0.8604267835617065,
+          0.7574819922447205
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=6UrcyZ-QeiU",
+        "start_time": 157.324,
+        "end_time": 159.326,
+        "signer_id": 205,
+        "label": 75,
+        "file": "Examples of Baby Sign Language",
+        "box": [
+          0.11269670724868774,
+          0.14291194081306458,
+          0.8604267835617065,
+          0.7574819922447205
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "6XcxbPfP5YQ",
+    "url": "https://www.youtube.com/watch?v=6XcxbPfP5YQ",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=6XcxbPfP5YQ",
+        "start_time": 19.12,
+        "end_time": 22.88,
+        "signer_id": 94,
+        "label": 75,
+        "file": "First 100 Social Function",
+        "box": [
+          0.09059950709342957,
+          0.14841678738594055,
+          1.0,
+          0.6619735360145569
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "75BkNdtDsoQ",
+    "url": "https://www.youtube.com/watch?v=75BkNdtDsoQ",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=75BkNdtDsoQ",
+        "start_time": 308.72,
+        "end_time": 315.52,
+        "signer_id": 77,
+        "label": 20,
+        "file": "Unit 1 Vocabulary(3)",
+        "box": [
+          0.05892074108123779,
+          0.2878473997116089,
+          1.0,
+          0.7961411476135254
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "7XHOmZYiBew",
+    "url": "www.youtube.com/watch?v=7XHOmZYiBew",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=7XHOmZYiBew",
+        "start_time": 0.0,
+        "end_time": 2.574,
+        "signer_id": 229,
+        "label": 75,
+        "file": "thank you in American Sign Language",
+        "box": [
+          0.009470313787460327,
+          0.2460743635892868,
+          1.0,
+          0.6499851942062378
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "7YYB3BEoksc",
+    "url": "https://www.youtube.com/watch?v=7YYB3BEoksc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=7YYB3BEoksc",
+        "start_time": 497.33,
+        "end_time": 503.002,
+        "signer_id": 43,
+        "label": 75,
+        "file": "Unit 1 Vocabulary(2)",
+        "box": [
+          0.04246705770492554,
+          0.0047622621059417725,
+          1.0,
+          0.8514305949211121
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=7YYB3BEoksc",
+        "start_time": 503.636,
+        "end_time": 506.039,
+        "signer_id": 43,
+        "label": 20,
+        "file": "Unit 1 Vocabulary(2)",
+        "box": [
+          0.04106646776199341,
+          0.004113554954528809,
+          0.9964743852615356,
+          0.8459137678146362
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=7YYB3BEoksc",
+        "start_time": 506.172,
+        "end_time": 507.073,
+        "signer_id": 43,
+        "label": 20,
+        "file": "Unit 1 Vocabulary(2)",
+        "box": [
+          0.08087891340255737,
+          0.001596897840499878,
+          0.9965277910232544,
+          0.8303190469741821
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=7YYB3BEoksc",
+        "start_time": 507.54,
+        "end_time": 508.274,
+        "signer_id": 43,
+        "label": 20,
+        "file": "Unit 1 Vocabulary(2)",
+        "box": [
+          0.007095515727996826,
+          0.009653329849243164,
+          0.9952013492584229,
+          0.8340203166007996
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=7YYB3BEoksc",
+        "start_time": 509.442,
+        "end_time": 510.21,
+        "signer_id": 43,
+        "label": 20,
+        "file": "Unit 1 Vocabulary(2)",
+        "box": [
+          0.09025752544403076,
+          0.0016717016696929932,
+          0.996587872505188,
+          0.8462216854095459
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "8jnbPaVPadc",
+    "url": "www.youtube.com/watch?v=8jnbPaVPadc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=8jnbPaVPadc",
+        "start_time": 0.0,
+        "end_time": 3.704,
+        "signer_id": 27,
+        "label": 75,
+        "file": "Baby Sign Language Thank You",
+        "box": [
+          0.04055112600326538,
+          0.19035300612449646,
+          0.9912411570549011,
+          0.7417662739753723
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "9g-hioQapYE",
+    "url": "https://www.youtube.com/watch?v=9g-hioQapYE",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=9g-hioQapYE",
+        "start_time": 33.4,
+        "end_time": 34.867,
+        "signer_id": 63,
+        "label": 75,
+        "file": "Aug to Oct Voc Captions",
+        "box": [
+          0.0321384072303772,
+          0.05861827731132507,
+          0.9999998807907104,
+          0.7580680847167969
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "BVO_yNElfZY",
+    "url": "https://www.youtube.com/watch?v=BVO_yNElfZY",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=BVO_yNElfZY",
+        "start_time": 0.334,
+        "end_time": 2.336,
+        "signer_id": 1,
+        "label": 20,
+        "file": "ASL Vocabulary yes",
+        "box": [
+          0.004730165004730225,
+          0.19176271557807922,
+          1.0,
+          0.9999969005584717
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=BVO_yNElfZY",
+        "start_time": 3.337,
+        "end_time": 5.005,
+        "signer_id": 1,
+        "label": 20,
+        "file": "ASL Vocabulary yes",
+        "box": [
+          0.004730165004730225,
+          0.19176271557807922,
+          1.0,
+          0.9999969005584717
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "Cgh1DXAQBuI",
+    "url": "https://www.youtube.com/watch?v=Cgh1DXAQBuI",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=Cgh1DXAQBuI",
+        "start_time": 50.884,
+        "end_time": 54.788,
+        "signer_id": 30,
+        "label": 20,
+        "file": "Barista ASL Vocabulary",
+        "box": [
+          0.02761995792388916,
+          0.2830809950828552,
+          1.0,
+          0.7084912657737732
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=Cgh1DXAQBuI",
+        "start_time": 149.516,
+        "end_time": 152.519,
+        "signer_id": 30,
+        "label": 75,
+        "file": "Barista ASL Vocabulary",
+        "box": [
+          0.07821321487426758,
+          0.3163173198699951,
+          0.9980927109718323,
+          0.7374974489212036
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "DOZJOFHs75s",
+    "url": "https://www.youtube.com/watch?v=DOZJOFHs75s",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=DOZJOFHs75s",
+        "start_time": 32.499,
+        "end_time": 34.201,
+        "signer_id": 95,
+        "label": 20,
+        "file": "ASL Lesson 1(1)",
+        "box": [
+          0.02768358588218689,
+          0.20118671655654907,
+          0.999558687210083,
+          0.8258385062217712
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=DOZJOFHs75s",
+        "start_time": 34.368,
+        "end_time": 35.702,
+        "signer_id": 95,
+        "label": 20,
+        "file": "ASL Lesson 1(1)",
+        "box": [
+          0.0351126492023468,
+          0.24721825122833252,
+          1.0,
+          0.8155972957611084
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=DOZJOFHs75s",
+        "start_time": 35.769,
+        "end_time": 37.037,
+        "signer_id": 95,
+        "label": 20,
+        "file": "ASL Lesson 1(1)",
+        "box": [
+          0.03567194938659668,
+          0.24732725322246552,
+          1.0,
+          0.7597575783729553
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=DOZJOFHs75s",
+        "start_time": 101.301,
+        "end_time": 105.606,
+        "signer_id": 95,
+        "label": 75,
+        "file": "ASL Lesson 1(1)",
+        "box": [
+          0.02947130799293518,
+          0.2896072268486023,
+          1.0,
+          0.840537965297699
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "E0nkn4JtHgU",
+    "url": "https://www.youtube.com/watch?v=E0nkn4JtHgU",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=E0nkn4JtHgU",
+        "start_time": 2.336,
+        "end_time": 8.008,
+        "signer_id": 144,
+        "label": 20,
+        "file": "yes - ASL sign for yes",
+        "box": [
+          0.10125717520713806,
+          0.08938649296760559,
+          1.0,
+          0.8943502902984619
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=E0nkn4JtHgU",
+        "start_time": 8.008,
+        "end_time": 12.012,
+        "signer_id": 144,
+        "label": 20,
+        "file": "yes - ASL sign for yes",
+        "box": [
+          0.10125717520713806,
+          0.08938649296760559,
+          1.0,
+          0.8943502902984619
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "Eq6SnaimpzQ",
+    "url": "https://www.youtube.com/watch?v=Eq6SnaimpzQ",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=Eq6SnaimpzQ",
+        "start_time": 340.04,
+        "end_time": 342.676,
+        "signer_id": 399,
+        "label": 20,
+        "file": "ASL Unit One Vocabulary",
+        "box": [
+          0.028234273195266724,
+          0.2973802089691162,
+          1.0,
+          0.7517472505569458
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "FNt4N8WFuVY",
+    "url": "https://www.youtube.com/watch?v=FNt4N8WFuVY",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=FNt4N8WFuVY",
+        "start_time": 157.286,
+        "end_time": 161.267,
+        "signer_id": 401,
+        "label": 20,
+        "file": "Asl vocab 2",
+        "box": [
+          0.06866040825843811,
+          0.08578777313232422,
+          0.9994800686836243,
+          0.9105464220046997
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "FwGL9FjFpYI",
+    "url": "https://www.youtube.com/watch?v=FwGL9FjFpYI&t=1s",
+    "splits": [
+      "test"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=FwGL9FjFpYI&t=1s",
+        "start_time": 367.934,
+        "end_time": 370.27,
+        "signer_id": 26,
+        "label": 75,
+        "file": "Unit 1 Vocabulary",
+        "box": [
+          0.1255801022052765,
+          0.37517234683036804,
+          1.0,
+          0.9492607712745667
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=FwGL9FjFpYI&t=1s",
+        "start_time": 532.165,
+        "end_time": 535.235,
+        "signer_id": 26,
+        "label": 20,
+        "file": "Unit 1 Vocabulary",
+        "box": [
+          0.15349352359771729,
+          0.34678784012794495,
+          1.0,
+          0.9256025552749634
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "HUMEcnkvhJU",
+    "url": "https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s",
+        "start_time": 1069.402,
+        "end_time": 1072.071,
+        "signer_id": 251,
+        "label": 75,
+        "file": "The First 100 Signs You Need to Know",
+        "box": [
+          0.0,
+          0.11623209714889526,
+          1.0,
+          0.752126932144165
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s",
+        "start_time": 1072.071,
+        "end_time": 1077.41,
+        "signer_id": 251,
+        "label": 75,
+        "file": "The First 100 Signs You Need to Know",
+        "box": [
+          0.0,
+          0.11623209714889526,
+          1.0,
+          0.752126932144165
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s",
+        "start_time": 1330.129,
+        "end_time": 1332.798,
+        "signer_id": 251,
+        "label": 20,
+        "file": "The First 100 Signs You Need to Know",
+        "box": [
+          0.0,
+          0.0893254280090332,
+          0.9993555545806885,
+          0.8391329050064087
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=HUMEcnkvhJU&t=862s",
+        "start_time": 1332.798,
+        "end_time": 1336.468,
+        "signer_id": 251,
+        "label": 20,
+        "file": "The First 100 Signs You Need to Know",
+        "box": [
+          0.0,
+          0.0893254280090332,
+          0.9993555545806885,
+          0.8391329050064087
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "JLNxO35tB-U",
+    "url": "www.youtube.com/watch?v=JLNxO35tB-U",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=JLNxO35tB-U",
+        "start_time": 0.0,
+        "end_time": 1.535,
+        "signer_id": 0,
+        "label": 20,
+        "file": "yes",
+        "box": [
+          0.03050968050956726,
+          0.2515786290168762,
+          1.0,
+          0.7618657946586609
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "KRrKqGEGdMg",
+    "url": "https://www.youtube.com/watch?v=KRrKqGEGdMg",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=KRrKqGEGdMg",
+        "start_time": 740.873,
+        "end_time": 745.812,
+        "signer_id": 32,
+        "label": 75,
+        "file": "ASL 1 Unit 3 Vocabulary",
+        "box": [
+          0.05861008167266846,
+          0.3151055574417114,
+          1.0,
+          0.9242398738861084
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "Kg0VRsnehgQ",
+    "url": "www.youtube.com/watch?v=Kg0VRsnehgQ",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=Kg0VRsnehgQ",
+        "start_time": 0.0,
+        "end_time": 1.835,
+        "signer_id": 287,
+        "label": 20,
+        "file": "SignSchool Yes",
+        "box": [
+          0.019846796989440918,
+          0.3805833160877228,
+          1.0,
+          0.8562707304954529
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "MAH3fmzKWM8",
+    "url": "https://www.youtube.com/watch?v=MAH3fmzKWM8",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=MAH3fmzKWM8",
+        "start_time": 0.0,
+        "end_time": 1.92,
+        "signer_id": 152,
+        "label": 75,
+        "file": "Thank you - Asl",
+        "box": [
+          0.11143717169761658,
+          0.16079676151275635,
+          0.9995733499526978,
+          0.4852341413497925
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "MDQQ9WZNwcc",
+    "url": "https://www.youtube.com/watch?v=MDQQ9WZNwcc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=MDQQ9WZNwcc",
+        "start_time": 118.985,
+        "end_time": 122.022,
+        "signer_id": 126,
+        "label": 20,
+        "file": "Beginner Vocabulary",
+        "box": [
+          0.0,
+          0.19158139824867249,
+          1.0,
+          0.8310178518295288
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=MDQQ9WZNwcc",
+        "start_time": 135.035,
+        "end_time": 141.007,
+        "signer_id": 126,
+        "label": 75,
+        "file": "Beginner Vocabulary",
+        "box": [
+          0.0,
+          0.2435418665409088,
+          1.0,
+          0.8951002955436707
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "OGQTouYS3zM",
+    "url": "www.youtube.com/watch?v=OGQTouYS3zM",
+    "splits": [
+      "test"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "test",
+        "url": "www.youtube.com/watch?v=OGQTouYS3zM",
+        "start_time": 0.0,
+        "end_time": 2.469,
+        "signer_id": 174,
+        "label": 75,
+        "file": "SignSchool ThankYou",
+        "box": [
+          0.020397692918777466,
+          0.3685683012008667,
+          1.0,
+          0.792054295539856
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "QUF1JHzBXhw",
+    "url": "https://www.youtube.com/watch?v=QUF1JHzBXhw",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=QUF1JHzBXhw",
+        "start_time": 0.0,
+        "end_time": 5.196,
+        "signer_id": 2,
+        "label": 75,
+        "file": "Thank you",
+        "box": [
+          0.0,
+          0.2354910671710968,
+          1.0,
+          0.8798049688339233
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "RMUydgQr9TE",
+    "url": "https://www.youtube.com/watch?v=RMUydgQr9TE",
+    "splits": [
+      "test"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=RMUydgQr9TE",
+        "start_time": 18.952,
+        "end_time": 21.221,
+        "signer_id": 26,
+        "label": 20,
+        "file": "ASL1 Class 4 New SIGNS plus Partner Practice QA and p29 Dialogue",
+        "box": [
+          0.16768932342529297,
+          0.15821099281311035,
+          1.0,
+          0.7386456727981567
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=RMUydgQr9TE",
+        "start_time": 41.441,
+        "end_time": 42.976,
+        "signer_id": 26,
+        "label": 75,
+        "file": "ASL1 Class 4 New SIGNS plus Partner Practice QA and p29 Dialogue",
+        "box": [
+          0.16757023334503174,
+          0.15275505185127258,
+          1.0,
+          0.7403545379638672
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "SI_7UivPW_I",
+    "url": "https://www.youtube.com/watch?v=SI_7UivPW_I",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=SI_7UivPW_I",
+        "start_time": 61.328,
+        "end_time": 63.43,
+        "signer_id": 24,
+        "label": 75,
+        "file": "Permission",
+        "box": [
+          0.08984565734863281,
+          0.4294411540031433,
+          0.9937552809715271,
+          0.8333410024642944
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=SI_7UivPW_I",
+        "start_time": 63.497,
+        "end_time": 66.7,
+        "signer_id": 24,
+        "label": 75,
+        "file": "Permission",
+        "box": [
+          0.08767586946487427,
+          0.4324110746383667,
+          0.9940317273139954,
+          0.825790286064148
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=SI_7UivPW_I",
+        "start_time": 66.767,
+        "end_time": 67.801,
+        "signer_id": 24,
+        "label": 75,
+        "file": "Permission",
+        "box": [
+          0.08057522773742676,
+          0.4213903248310089,
+          0.9997202157974243,
+          0.8427404761314392
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "SJAhRxI7i9c",
+    "url": "https://www.youtube.com/watch?v=SJAhRxI7i9c",
+    "splits": [
+      "test"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=SJAhRxI7i9c",
+        "start_time": 163.932,
+        "end_time": 167.435,
+        "signer_id": 10,
+        "label": 20,
+        "file": "Lesson 4 Vocabulary - A Basic Course (ABC) in ASL",
+        "box": [
+          0.08965247869491577,
+          0.23424974083900452,
+          1.0,
+          0.6343202590942383
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "S_LEeTt2McM",
+    "url": "https://www.youtube.com/watch?v=S_LEeTt2McM",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=S_LEeTt2McM",
+        "start_time": 244.044,
+        "end_time": 245.512,
+        "signer_id": 227,
+        "label": 20,
+        "file": "ASL Unit 1 Vocab with Captions",
+        "box": [
+          0.0,
+          0.09501203894615173,
+          0.9932461977005005,
+          0.8788496255874634
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "TDoqoJDX280",
+    "url": "https://www.youtube.com/watch?v=TDoqoJDX280",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=TDoqoJDX280",
+        "start_time": 123.991,
+        "end_time": 130.33,
+        "signer_id": 124,
+        "label": 20,
+        "file": "Making Conversation Vocabulary  ASL - American Sign Language",
+        "box": [
+          0.0389116108417511,
+          0.2164178490638733,
+          1.0,
+          0.8333215117454529
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "Te0eziWqJPw",
+    "url": "https://www.youtube.com/watch?v=Te0eziWqJPw",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=Te0eziWqJPw",
+        "start_time": 0.0,
+        "end_time": 3.867,
+        "signer_id": 69,
+        "label": 75,
+        "file": "How to sign Thank You - ASL Vocabulary Series",
+        "box": [
+          0.0,
+          0.2198648750782013,
+          1.0,
+          0.7941616177558899
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "V7WEPn3RJsc",
+    "url": "https://www.youtube.com/watch?v=V7WEPn3RJsc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=V7WEPn3RJsc",
+        "start_time": 34.243,
+        "end_time": 36.245,
+        "signer_id": 339,
+        "label": 20,
+        "file": "Unit 2 Vocabulary",
+        "box": [
+          0.12064087390899658,
+          0.2791580855846405,
+          0.8812791705131531,
+          0.6840377449989319
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "V9nSkd0Oib4",
+    "url": "https://www.youtube.com/watch?v=V9nSkd0Oib4",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=V9nSkd0Oib4",
+        "start_time": 0.0,
+        "end_time": 2.067,
+        "signer_id": 0,
+        "label": 20,
+        "file": "YES(1)",
+        "box": [
+          0.004637300968170166,
+          0.09874576330184937,
+          0.9940301179885864,
+          0.9320473670959473
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "WxY7E9P46DM",
+    "url": "https://www.youtube.com/watch?v=WxY7E9P46DM",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=WxY7E9P46DM",
+        "start_time": 336.24,
+        "end_time": 342.46,
+        "signer_id": 394,
+        "label": 20,
+        "file": "deaffriendly ASL Vocabulary - Hotel",
+        "box": [
+          0.04004228115081787,
+          0.13552048802375793,
+          0.9971306324005127,
+          0.8084677457809448
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "XtkDeYBnR8o",
+    "url": "https://www.youtube.com/watch?v=XtkDeYBnR8o",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=XtkDeYBnR8o",
+        "start_time": 186.92,
+        "end_time": 188.588,
+        "signer_id": 309,
+        "label": 75,
+        "file": "Basic Sign Language for Caregivers (mealtime)",
+        "box": [
+          0.06285074353218079,
+          0.41548803448677063,
+          1.0,
+          0.7944279909133911
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=XtkDeYBnR8o",
+        "start_time": 189.589,
+        "end_time": 191.258,
+        "signer_id": 309,
+        "label": 75,
+        "file": "Basic Sign Language for Caregivers (mealtime)",
+        "box": [
+          0.06285074353218079,
+          0.41548803448677063,
+          1.0,
+          0.7944279909133911
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "__lLQ3mhCvM",
+    "url": "https://www.youtube.com/watch?v=__lLQ3mhCvM",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=__lLQ3mhCvM",
+        "start_time": 0.0,
+        "end_time": 2.8,
+        "signer_id": 190,
+        "label": 75,
+        "file": "How to sign Thank you",
+        "box": [
+          0.028470903635025024,
+          0.4411928653717041,
+          0.9992700219154358,
+          0.841044545173645
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "_uxgyigXU3g",
+    "url": "https://www.youtube.com/watch?v=_uxgyigXU3g",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=_uxgyigXU3g",
+        "start_time": 0.0,
+        "end_time": 2.16,
+        "signer_id": 152,
+        "label": 20,
+        "file": "Yes - Asl",
+        "box": [
+          0.1127714216709137,
+          0.14972034096717834,
+          1.0,
+          0.49372225999832153
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "bX1eJjB3nyA",
+    "url": "https://www.youtube.com/watch?v=bX1eJjB3nyA",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=bX1eJjB3nyA",
+        "start_time": 144.578,
+        "end_time": 146.613,
+        "signer_id": 261,
+        "label": 20,
+        "file": "ASL Basic Classroom Signs",
+        "box": [
+          0.08758753538131714,
+          0.11567306518554688,
+          1.0,
+          0.8162904381752014
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "cxXEULq9Jpc",
+    "url": "https://www.youtube.com/watch?v=cxXEULq9Jpc",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=cxXEULq9Jpc",
+        "start_time": 743.443,
+        "end_time": 745.712,
+        "signer_id": 265,
+        "label": 75,
+        "file": "ASL1Chapter2 Vocab",
+        "box": [
+          0.07619035243988037,
+          0.23090872168540955,
+          1.0,
+          0.7613070011138916
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=cxXEULq9Jpc",
+        "start_time": 745.778,
+        "end_time": 750.383,
+        "signer_id": 265,
+        "label": 75,
+        "file": "ASL1Chapter2 Vocab",
+        "box": [
+          0.06309613585472107,
+          0.22599846124649048,
+          1.0,
+          0.7795378565788269
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "eMZdggjnLQA",
+    "url": "https://www.youtube.com/watch?v=eMZdggjnLQA",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=eMZdggjnLQA",
+        "start_time": 31.732,
+        "end_time": 35.669,
+        "signer_id": 24,
+        "label": 75,
+        "file": "Introductions B Review",
+        "box": [
+          0.08143320679664612,
+          0.32974979281425476,
+          1.0,
+          0.860939085483551
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=eMZdggjnLQA",
+        "start_time": 119.753,
+        "end_time": 123.69,
+        "signer_id": 24,
+        "label": 20,
+        "file": "Introductions B Review",
+        "box": [
+          0.06547418236732483,
+          0.3362457752227783,
+          1.0,
+          0.8457988500595093
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "eXpXg4q-qEQ",
+    "url": "https://www.youtube.com/watch?v=eXpXg4q-qEQ&t=170s",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=eXpXg4q-qEQ&t=170s",
+        "start_time": 446.68,
+        "end_time": 452.652,
+        "signer_id": 98,
+        "label": 75,
+        "file": "CCHS ASL Unit 1",
+        "box": [
+          0.10892021656036377,
+          0.3104807138442993,
+          0.9001579284667969,
+          0.7943516373634338
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "g59_3vr_NT0",
+    "url": "https://www.youtube.com/watch?v=g59_3vr_NT0",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=g59_3vr_NT0",
+        "start_time": 261.333,
+        "end_time": 265.367,
+        "signer_id": 163,
+        "label": 20,
+        "file": "Mr Miseners ASL lesson 4 review",
+        "box": [
+          0.037019938230514526,
+          0.17224889993667603,
+          1.0,
+          0.7918810248374939
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "gPlAfYvevxc",
+    "url": "www.youtube.com/watch?v=gPlAfYvevxc",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "www.youtube.com/watch?v=gPlAfYvevxc",
+        "start_time": 0.0,
+        "end_time": 3.12,
+        "signer_id": 66,
+        "label": 20,
+        "file": "Yes in Sign Language ASL Dictionary for kids",
+        "box": [
+          0.044264376163482666,
+          0.20482976734638214,
+          1.0,
+          0.7376105189323425
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "gQKqDXE-LJ8",
+    "url": "https://www.youtube.com/watch?v=gQKqDXE-LJ8",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=gQKqDXE-LJ8",
+        "start_time": 70.2,
+        "end_time": 72.733,
+        "signer_id": 63,
+        "label": 75,
+        "file": "School Signs",
+        "box": [
+          0.08329835534095764,
+          0.24755926430225372,
+          1.0,
+          0.7695483565330505
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "gpNDuOwyW7Q",
+    "url": "www.youtube.com/watch?v=gpNDuOwyW7Q",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=gpNDuOwyW7Q",
+        "start_time": 0.0,
+        "end_time": 3.971,
+        "signer_id": 38,
+        "label": 20,
+        "file": "yes in American Sign Language",
+        "box": [
+          0.01862955093383789,
+          0.246578186750412,
+          1.0,
+          0.7036362886428833
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "h8dstbX5kN0",
+    "url": "www.youtube.com/watch?v=h8dstbX5kN0",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=h8dstbX5kN0",
+        "start_time": 0.0,
+        "end_time": 3.57,
+        "signer_id": 27,
+        "label": 20,
+        "file": "Baby Sign Language Yes",
+        "box": [
+          0.05980309844017029,
+          0.1622779667377472,
+          1.0,
+          0.7406435012817383
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "iDWntsY_rZM",
+    "url": "https://www.youtube.com/watch?v=iDWntsY_rZM",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=iDWntsY_rZM",
+        "start_time": 507.999,
+        "end_time": 510.448,
+        "signer_id": 164,
+        "label": 20,
+        "file": "ASL 1 - Unit 1 Vocabulary Word List",
+        "box": [
+          0.05133676528930664,
+          0.205644428730011,
+          0.9999322891235352,
+          0.8288979530334473
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=iDWntsY_rZM",
+        "start_time": 528.758,
+        "end_time": 533.379,
+        "signer_id": 164,
+        "label": 75,
+        "file": "ASL 1 - Unit 1 Vocabulary Word List",
+        "box": [
+          0.06413295865058899,
+          0.06538334488868713,
+          1.0,
+          0.849590003490448
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "iHR2uV-Uxc8",
+    "url": "https://www.youtube.com/watch?v=iHR2uV-Uxc8",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=iHR2uV-Uxc8",
+        "start_time": 317.35,
+        "end_time": 320.887,
+        "signer_id": 349,
+        "label": 20,
+        "file": "ASL conversation class 2",
+        "box": [
+          0.09317168593406677,
+          0.13149699568748474,
+          0.9998085498809814,
+          0.8045408725738525
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "kMO8kgPiQHY",
+    "url": "https://www.youtube.com/watch?v=kMO8kgPiQHY",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=kMO8kgPiQHY",
+        "start_time": 0.0,
+        "end_time": 2.933,
+        "signer_id": 3,
+        "label": 20,
+        "file": "YES(2)",
+        "box": [
+          0.19750192761421204,
+          0.2702285349369049,
+          1.0,
+          0.7664965987205505
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "lJXvGI7r_Fc",
+    "url": "www.youtube.com/watch?v=lJXvGI7r_Fc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=lJXvGI7r_Fc",
+        "start_time": 0.0,
+        "end_time": 2.903,
+        "signer_id": 110,
+        "label": 75,
+        "file": "thank you 1",
+        "box": [
+          0.09929543733596802,
+          0.289018452167511,
+          1.0,
+          0.6618335247039795
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "lSxAVvE9sPc",
+    "url": "https://www.youtube.com/watch?v=lSxAVvE9sPc",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=lSxAVvE9sPc",
+        "start_time": 42.976,
+        "end_time": 44.945,
+        "signer_id": 22,
+        "label": 20,
+        "file": "Unit 1 Survival Signs",
+        "box": [
+          0.1613282561302185,
+          0.3885127902030945,
+          1.0,
+          0.8777710795402527
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "lzpP3xwMnVM",
+    "url": "https://www.youtube.com/watch?v=lzpP3xwMnVM",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=lzpP3xwMnVM",
+        "start_time": 0.667,
+        "end_time": 2.336,
+        "signer_id": 1,
+        "label": 75,
+        "file": "ASL Vocabulary Thank you",
+        "box": [
+          0.006344735622406006,
+          0.2016770839691162,
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=lzpP3xwMnVM",
+        "start_time": 3.67,
+        "end_time": 5.672,
+        "signer_id": 1,
+        "label": 75,
+        "file": "ASL Vocabulary Thank you",
+        "box": [
+          0.006344735622406006,
+          0.2016770839691162,
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "mfrGIHTnKvI",
+    "url": "https://www.youtube.com/watch?v=mfrGIHTnKvI",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=mfrGIHTnKvI",
+        "start_time": 134.348,
+        "end_time": 136.553,
+        "signer_id": 94,
+        "label": 20,
+        "file": "ASL Signs for family and basic school related words",
+        "box": [
+          0.06420660018920898,
+          0.267228364944458,
+          0.9953320026397705,
+          0.732845664024353
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "nvaS2J5mcEk",
+    "url": "https://www.youtube.com/watch?v=nvaS2J5mcEk",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=nvaS2J5mcEk",
+        "start_time": 381.981,
+        "end_time": 384.784,
+        "signer_id": 417,
+        "label": 20,
+        "file": "Unit 1(1)",
+        "box": [
+          0.12028196454048157,
+          0.0,
+          0.814247190952301,
+          1.0
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "otTiJBUrJmI",
+    "url": "https://www.youtube.com/watch?v=otTiJBUrJmI",
+    "splits": [
+      "test"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=otTiJBUrJmI",
+        "start_time": 130.33,
+        "end_time": 132.799,
+        "signer_id": 10,
+        "label": 75,
+        "file": "Lesson 3 Vocabulary - A Basic Course (ABC) in ASL",
+        "box": [
+          0.12340867519378662,
+          0.33814698457717896,
+          1.0,
+          0.6444690227508545
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "owXsDIKq4lk",
+    "url": "https://www.youtube.com/watch?v=owXsDIKq4lk",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=owXsDIKq4lk",
+        "start_time": 121.388,
+        "end_time": 124.925,
+        "signer_id": 391,
+        "label": 75,
+        "file": "ASL Lesson 1",
+        "box": [
+          0.05117782950401306,
+          0.34929192066192627,
+          1.0,
+          0.8508710265159607
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=owXsDIKq4lk",
+        "start_time": 162.796,
+        "end_time": 166.8,
+        "signer_id": 391,
+        "label": 20,
+        "file": "ASL Lesson 1",
+        "box": [
+          0.05308234691619873,
+          0.355535626411438,
+          1.0,
+          0.8715952634811401
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "p8OYydc3WQM",
+    "url": "https://www.youtube.com/watch?v=p8OYydc3WQM",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=p8OYydc3WQM",
+        "start_time": 81.148,
+        "end_time": 85.352,
+        "signer_id": 262,
+        "label": 20,
+        "file": "SN Unit 1 Video Vocab Review",
+        "box": [
+          0.07791662216186523,
+          0.15201884508132935,
+          1.0,
+          0.7777125239372253
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "pD4QabDQr6M",
+    "url": "https://www.youtube.com/watch?v=pD4QabDQr6M",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=pD4QabDQr6M",
+        "start_time": 25.392,
+        "end_time": 28.328,
+        "signer_id": 164,
+        "label": 20,
+        "file": "Greetings  Answers in American Sign Language",
+        "box": [
+          0.12272179126739502,
+          0.14663997292518616,
+          1.0,
+          0.9007272720336914
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "pj0YH_l8TNM",
+    "url": "https://www.youtube.com/watch?v=pj0YH_l8TNM",
+    "splits": [
+      "test"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "test",
+        "url": "https://www.youtube.com/watch?v=pj0YH_l8TNM",
+        "start_time": 0.0,
+        "end_time": 1.468,
+        "signer_id": 67,
+        "label": 75,
+        "file": "THANK-YOU",
+        "box": [
+          0.02451401948928833,
+          0.25927239656448364,
+          1.0,
+          0.7067605257034302
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "q_p38s5JsXo",
+    "url": "https://www.youtube.com/watch?v=q_p38s5JsXo",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=q_p38s5JsXo",
+        "start_time": 39.0,
+        "end_time": 41.64,
+        "signer_id": 12,
+        "label": 20,
+        "file": "Signing Naturally Unit 2",
+        "box": [
+          0.1503632366657257,
+          0.2889164388179779,
+          1.0,
+          0.7602745890617371
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=q_p38s5JsXo",
+        "start_time": 42.12,
+        "end_time": 42.92,
+        "signer_id": 12,
+        "label": 20,
+        "file": "Signing Naturally Unit 2",
+        "box": [
+          0.14836066961288452,
+          0.35389015078544617,
+          1.0,
+          0.7376357316970825
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "rWIDL_GpaJc",
+    "url": "https://www.youtube.com/watch?v=rWIDL_GpaJc&t=3s",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=rWIDL_GpaJc&t=3s",
+        "start_time": 129.488,
+        "end_time": 134.692,
+        "signer_id": 274,
+        "label": 20,
+        "file": "Learn American Sign Language Basic Vocabulary",
+        "box": [
+          0.07150700688362122,
+          0.28801608085632324,
+          1.0,
+          0.8065417408943176
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "rkQZQhloXuE",
+    "url": "https://www.youtube.com/watch?v=rkQZQhloXuE",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=rkQZQhloXuE",
+        "start_time": 257.157,
+        "end_time": 259.493,
+        "signer_id": 370,
+        "label": 20,
+        "file": "Basic Sign Language for Caregivers of the DeafHard of Hearing",
+        "box": [
+          0.039835721254348755,
+          0.4195893406867981,
+          1.0,
+          0.7721177339553833
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=rkQZQhloXuE",
+        "start_time": 259.826,
+        "end_time": 262.162,
+        "signer_id": 370,
+        "label": 20,
+        "file": "Basic Sign Language for Caregivers of the DeafHard of Hearing",
+        "box": [
+          0.039835721254348755,
+          0.4195893406867981,
+          1.0,
+          0.7721177339553833
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=rkQZQhloXuE",
+        "start_time": 304.638,
+        "end_time": 305.972,
+        "signer_id": 370,
+        "label": 75,
+        "file": "Basic Sign Language for Caregivers of the DeafHard of Hearing",
+        "box": [
+          0.04197895526885986,
+          0.3926563858985901,
+          1.0,
+          0.8257495164871216
+        ]
+      },
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=rkQZQhloXuE",
+        "start_time": 306.973,
+        "end_time": 308.642,
+        "signer_id": 370,
+        "label": 75,
+        "file": "Basic Sign Language for Caregivers of the DeafHard of Hearing",
+        "box": [
+          0.04197895526885986,
+          0.3926563858985901,
+          1.0,
+          0.8257495164871216
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "sH87G_Bz_nA",
+    "url": "www.youtube.com/watch?v=sH87G_Bz_nA",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=sH87G_Bz_nA",
+        "start_time": 0.0,
+        "end_time": 3.036,
+        "signer_id": 110,
+        "label": 75,
+        "file": "thank you 2",
+        "box": [
+          0.08790233731269836,
+          0.29320693016052246,
+          1.0,
+          0.6789067983627319
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "sQELZPmche8",
+    "url": "https://www.youtube.com/watch?v=sQELZPmche8",
+    "splits": [
+      "val"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=sQELZPmche8",
+        "start_time": 23.946,
+        "end_time": 26.426,
+        "signer_id": 140,
+        "label": 75,
+        "file": "ASL - ASL Necessities for ASL 1",
+        "box": [
+          0.04411545395851135,
+          0.1529504954814911,
+          0.9971968531608582,
+          0.8880170583724976
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "val",
+        "url": "https://www.youtube.com/watch?v=sQELZPmche8",
+        "start_time": 40.522,
+        "end_time": 43.205,
+        "signer_id": 140,
+        "label": 20,
+        "file": "ASL - ASL Necessities for ASL 1",
+        "box": [
+          0.0521923303604126,
+          0.09254685044288635,
+          1.0,
+          0.8567215800285339
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "t8Hr0IHghrQ",
+    "url": "www.youtube.com/watch?v=t8Hr0IHghrQ",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=t8Hr0IHghrQ",
+        "start_time": 0.0,
+        "end_time": 3.003,
+        "signer_id": 110,
+        "label": 75,
+        "file": "thank you 3",
+        "box": [
+          0.09733915328979492,
+          0.2840365767478943,
+          1.0,
+          0.6679611802101135
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "uPKOwziViaw",
+    "url": "https://www.youtube.com/watch?v=uPKOwziViaw",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "thank you",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=uPKOwziViaw",
+        "start_time": 555.088,
+        "end_time": 557.157,
+        "signer_id": 124,
+        "label": 75,
+        "file": "Unit 1 Vocabulary  ASL Level 1 - American Sign Language",
+        "box": [
+          0.0,
+          0.12282872200012207,
+          0.9978182315826416,
+          0.902070164680481
+        ]
+      },
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=uPKOwziViaw",
+        "start_time": 608.141,
+        "end_time": 609.642,
+        "signer_id": 124,
+        "label": 20,
+        "file": "Unit 1 Vocabulary  ASL Level 1 - American Sign Language",
+        "box": [
+          0.006676286458969116,
+          0.018832474946975708,
+          0.9929115772247314,
+          0.9287076592445374
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "wc2A8AZepy4",
+    "url": "www.youtube.com/watch?v=wc2A8AZepy4",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "www.youtube.com/watch?v=wc2A8AZepy4",
+        "start_time": 0.0,
+        "end_time": 3.17,
+        "signer_id": 110,
+        "label": 20,
+        "file": "yes(1)",
+        "box": [
+          0.0888214111328125,
+          0.24247786402702332,
+          1.0,
+          0.6756958961486816
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "yG09SQB0Hds",
+    "url": "https://www.youtube.com/watch?v=yG09SQB0Hds",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=yG09SQB0Hds",
+        "start_time": 73.74,
+        "end_time": 75.042,
+        "signer_id": 160,
+        "label": 20,
+        "file": "American Sign Language Learning the basics",
+        "box": [
+          0.026664942502975464,
+          0.29062533378601074,
+          0.9991581439971924,
+          0.7653427720069885
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "yq5jgmkYOBo",
+    "url": "https://www.youtube.com/watch?v=yq5jgmkYOBo",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=yq5jgmkYOBo",
+        "start_time": 0.0,
+        "end_time": 2.067,
+        "signer_id": 62,
+        "label": 20,
+        "file": "Sign for YES from page 15",
+        "box": [
+          0.06400331854820251,
+          0.20699989795684814,
+          1.0,
+          0.7594817876815796
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "zGwP9fAhpl4",
+    "url": "https://www.youtube.com/watch?v=zGwP9fAhpl4",
+    "splits": [
+      "train"
+    ],
+    "annotations": [
+      {
+        "sign": "yes",
+        "split": "train",
+        "url": "https://www.youtube.com/watch?v=zGwP9fAhpl4",
+        "start_time": 0.0,
+        "end_time": 4.72,
+        "signer_id": 2,
+        "label": 20,
+        "file": "Yes",
+        "box": [
+          0.0,
+          0.137131929397583,
+          1.0,
+          0.8112356662750244
+        ]
+      }
+    ]
+  }
+]
